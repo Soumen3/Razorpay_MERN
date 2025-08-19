@@ -1,0 +1,53 @@
+// Product data for the ecommerce site
+const products = [
+	{
+		id: 1,
+		name: 'Classic T-shirt',
+		image: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f',
+		description: 'Soft cotton T-shirt for everyday comfort.',
+		price: 499,
+		category: 'Clothing',
+		brand: 'CottonWear',
+		rating: 4.5,
+		numReviews: 120,
+		countInStock: 50,
+	},
+	{
+		id: 2,
+		name: 'Blue Denim Jeans',
+		image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9',
+		description: 'Stylish blue jeans with a modern fit.',
+		price: 1299,
+		category: 'Clothing',
+		brand: 'DenimPro',
+		rating: 4.2,
+		numReviews: 85,
+		countInStock: 30,
+	},
+	{
+		id: 3,
+		name: 'Running Shoes',
+		image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff',
+		description: 'Lightweight shoes for running and walking.',
+		price: 1999,
+		category: 'Footwear',
+		brand: 'RunFast',
+		rating: 4.7,
+		numReviews: 200,
+		countInStock: 40,
+	},
+	{
+		id: 4,
+		name: 'Leather Wallet',
+		image: 'https://images.unsplash.com/photo-1641932969401-a541b8f29155',
+		description: 'Premium leather wallet with multiple compartments.',
+		price: 799,
+		category: 'Accessories',
+		brand: 'LeatherLux',
+		rating: 4.4,
+		numReviews: 60,
+		countInStock: 25,
+	},
+];
+
+export default products;
